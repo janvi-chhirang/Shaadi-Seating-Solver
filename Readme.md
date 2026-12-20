@@ -1,6 +1,17 @@
 # Shaadi Seating Solver 💍
 
-# DEMO:- https://shaadi-seating-solver-blond.vercel.app
+## 🚀 Live Demo
+
+**Try Shaadi Seating Solver:** [Open Live Application](https://shaadi-seating-solver-blond.vercel.app/login)
+
+| Service | Deployment |
+|---|---|
+| Frontend | [Vercel](https://shaadi-seating-solver-blond.vercel.app/) |
+| Backend API | [Render](https://shaadi-seating-backend.onrender.com/health) |
+| Python Optimization Solver | [Render](https://shaadi-seating-solver.onrender.com/health) |
+| Database | Amazon DynamoDB |
+
+**Note:** Free hosting services may take some time to wake up after inactivity.
 
 ### Intelligent Wedding Seating Management & Optimization Platform
 
