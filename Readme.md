@@ -14,7 +14,7 @@ Built using React, Node.js, Python, Google OR-Tools and Amazon DynamoDB.
 
 ## 🚀 Live Demo
 
-**Try Shaadi Seating Solver:** [Open Live Application](https://shaadi-seating-solver-blond.vercel.app/login)
+**Try Shaadi Seating Solver:**https://shaadi-seating-solver-blond.vercel.app/login
 
 | Service | Deployment |
 |---|---|
