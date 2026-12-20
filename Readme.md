@@ -1,6 +1,6 @@
 # Shaadi Seating Solver 💍
 
-DEMO:- https://shaadi-seating-solver-blond.vercel.app/login
+[Live Demo](https://shaadi-seating-solver-blond.vercel.app/)
 
 ### Intelligent Wedding Seating Management & Optimization Platform
 
